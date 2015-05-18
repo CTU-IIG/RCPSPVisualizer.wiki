@@ -5,3 +5,5 @@ The program generates graphical figures (e.g. precedence graphs, resources utili
 If you include the generated graphics in your paper, please cite our original paper in your publication list.
 
 Libor Bukata, Přemysl Šůcha, Zdeněk Hanzálek, Solving the Resource Constrained Project Scheduling Problem using the parallel Tabu Search designed for the CUDA platform, Journal of Parallel and Distributed Computing, Volume 77, March 2015, Pages 58-68, ISSN 0743-7315, <http://dx.doi.org/10.1016/j.jpdc.2014.11.005>.
+
+**Examples of generated figures:**
