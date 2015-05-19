@@ -6,4 +6,7 @@ If you include the generated graphics in your paper, please cite our original pa
 
 Libor Bukata, Přemysl Šůcha, Zdeněk Hanzálek, Solving the Resource Constrained Project Scheduling Problem using the parallel Tabu Search designed for the CUDA platform, Journal of Parallel and Distributed Computing, Volume 77, March 2015, Pages 58-68, ISSN 0743-7315, <http://dx.doi.org/10.1016/j.jpdc.2014.11.005>.
 
-**Examples of generated figures:**
+**Examples of generated figures:**   
+[[images/j301_1_GH.png]]   
+[[images/j301_2_RU_ILP.png]]
+[[images/j301_1_RU.png]]
